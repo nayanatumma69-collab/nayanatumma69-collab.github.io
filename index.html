@@ -366,6 +366,35 @@ form input,form textarea{width:100%;padding:11px 13px;border-radius:9px;border:1
 form input:focus,form textarea:focus{outline:3px solid #4f46e566}
 form button{margin-top:18px;cursor:pointer;font-family:inherit}
 @media(max-width:760px){.contact-grid{grid-template-columns:1fr}}</style>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nayanatumma69-collab.github.io/">
+  <meta property="og:title" content="Nayana Tumma | GenAI &amp; Agentic AI Portfolio">
+  <meta property="og:description" content="From recruiter to AI builder. Projects in GenAI, RAG and AI agents.">
+  <meta property="og:image" content="https://nayanatumma69-collab.github.io/assets/preview-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    .open-badge{display:inline-flex;align-items:center;gap:8px;background:#d1fae5;color:#065f46;border:1px solid #047857;border-radius:30px;padding:5px 14px;font-size:13px;font-weight:700}
+    .open-badge i{width:9px;height:9px;border-radius:50%;background:#059669}
+    .hero-band .hero p.roles{font-size:13px;font-weight:600;margin:8px 0 18px}
+    .project-grid{align-items:start}
+    .shot{display:block;width:100%;border-radius:10px;margin-bottom:15px}
+    .case{margin:0 0 18px;border-top:1px solid #0e749055;padding-top:12px}
+    .case summary{cursor:pointer;font-weight:700;color:#047857}
+    .case h4{margin:12px 0 3px;font-size:13px}
+    .arch{width:100%;height:auto;margin-top:8px}
+    .arch text{font:600 15px 'DM Sans',sans-serif;fill:#0d2b2b;text-anchor:middle}
+    .arch text.l{font-size:12px;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:4px}
+    .journey{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .nav-links{gap:20px}
+    @media(max-width:760px){.journey{grid-template-columns:1fr}}
+  </style>
+  <style>
+    .cert{display:flex;gap:24px;align-items:center;margin-top:20px;padding-top:20px;border-top:1px solid #0e749055}
+    .cert img{width:260px;height:auto;display:block;border-radius:10px;border:1px solid #0e749055}
+    .cert .btn{display:inline-block;margin-top:12px}
+    @media(max-width:700px){.cert{flex-direction:column;align-items:flex-start}.cert img{width:100%}}
+  </style>
 </head>
 
 <body>
@@ -377,6 +406,7 @@ form button{margin-top:18px;cursor:pointer;font-family:inherit}
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
       <a class="gh-btn" href="https://github.com/nayanatumma69-collab" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a>
@@ -387,6 +417,8 @@ form button{margin-top:18px;cursor:pointer;font-family:inherit}
 <header class="hero-band">
   <div class="hero container">
   <div class="reveal">
+    <div class="open-badge"><i></i> Open to work · Pune, India</div>
+    <p class="roles">GenAI Engineer · Agentic AI · AI Engineer · AI Automation (entry level)</p>
     <div class="eyebrow">GenAI • Agentic AI • Python</div>
     <h1>Building intelligent solutions with <span class="gradient">AI & Automation.</span></h1>
     <p>
@@ -513,6 +545,12 @@ form button{margin-top:18px;cursor:pointer;font-family:inherit}
             <span class="tag">Python</span><span class="tag">NLP</span>
             <span class="tag">Sentence Transformers</span><span class="tag">Streamlit</span>
           </div>
+          <img class="shot" src="assets/shots/resume.gif" alt="Resume Screening AI demo" onerror="this.remove()">
+          <details class="case"><summary>Case study</summary>
+            <h4>Problem</h4><p>Comparing many resumes with a job description by hand is slow, and keyword matching can miss relevant experience.</p>
+            <h4>Approach</h4><p>Extract PDF text, clean it with NLP preprocessing, create Sentence-BERT embeddings and compare them using cosine similarity.</p>
+            <h4>Result</h4><p>A deployed Streamlit app that supports candidate relevance scoring and ranking.</p>
+          </details>
           <div class="project-links">
             <a href="https://resume-screening-ai-8g7xzgkhckndkfznumxlah.streamlit.app/" target="_blank" rel="noopener">🚀 Live Demo ↗</a>
             <a href="https://github.com/nayanatumma69-collab/Resume-Screening-AI" target="_blank" rel="noopener">💻 Code ↗</a>
@@ -529,6 +567,12 @@ form button{margin-top:18px;cursor:pointer;font-family:inherit}
             <span class="tag">Python</span><span class="tag">Groq API</span>
             <span class="tag">LLM</span><span class="tag">Streamlit</span>
           </div>
+          <img class="shot" src="assets/shots/content.gif" alt="AI Content Generator demo" onerror="this.remove()">
+          <details class="case"><summary>Case study</summary>
+            <h4>Problem</h4><p>Drafting and refining written content from scratch takes repeated effort.</p>
+            <h4>Approach</h4><p>Send user prompts to an LLM through the Groq API, with refinement, regeneration and session state.</p>
+            <h4>Result</h4><p>A deployed app showing word count, character count and estimated reading time.</p>
+          </details>
           <div class="project-links">
             <a href="https://ai-content-generator-kkwzg66gdmwsswxj4dsfs2.streamlit.app/" target="_blank" rel="noopener">🚀 Live Demo ↗</a>
             <a href="https://github.com/nayanatumma69-collab/AI-Content-Generator" target="_blank" rel="noopener">💻 Code ↗</a>
@@ -545,6 +589,12 @@ form button{margin-top:18px;cursor:pointer;font-family:inherit}
             <span class="tag">Python</span><span class="tag">Scikit-learn</span>
             <span class="tag">Random Forest</span><span class="tag">Streamlit</span>
           </div>
+          <img class="shot" src="assets/shots/student.gif" alt="Student Success Dashboard demo" onerror="this.remove()">
+          <details class="case"><summary>Case study</summary>
+            <h4>Problem</h4><p>Students who need support can be hard to spot from raw attendance and assignment records.</p>
+            <h4>Approach</h4><p>Logistic Regression and Random Forest classification on academic indicators, with Plotly charts and filtering.</p>
+            <h4>Result</h4><p>A dashboard that flags at-risk students and drafts support emails for review before sending.</p>
+          </details>
           <div class="project-links">
             <a href="https://github.com/Ronitparmar13/Student_At-Risk_Prediction" target="_blank" rel="noopener">💻 Code ↗</a>
           </div>
@@ -564,6 +614,12 @@ form button{margin-top:18px;cursor:pointer;font-family:inherit}
             <span class="tag">RAG</span><span class="tag">ChromaDB</span>
             <span class="tag">Pydantic</span><span class="tag">Streamlit</span>
           </div>
+          <img class="shot" src="assets/shots/claimforge.gif" alt="ClaimForge AI demo" onerror="this.remove()">
+          <details class="case"><summary>Case study</summary>
+            <h4>Problem</h4><p>Claim review means checking policy conditions across documents, and uncertain cases need human judgement.</p>
+            <h4>Approach</h4><p>A LangGraph agent retrieves policy text, grades it, rewrites weak queries, falls back to web search and checks its own answer.</p>
+            <h4>Result</h4><p>A deployed app with confidence scoring, human handoff and audit-trail logs.</p><h4>Architecture</h4><svg class="arch" viewBox="0 0 600 600" role="img" aria-label="ClaimForge agent workflow: retrieve, grade, rewrite and retry, web search fallback, adjudicate, quality check, then finish or escalate to a human"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3f605e"/></marker></defs><rect x="115.0" y="8" width="170" height="44" rx="10" fill="#fff" stroke="#047857" stroke-width="2.5"/><text x="200" y="35">Retrieve policy</text><rect x="115.0" y="98" width="170" height="44" rx="10" fill="#fff" stroke="#0e7490" stroke-width="2.5"/><text x="200" y="125">Grade relevance</text><rect x="385.0" y="98" width="170" height="44" rx="10" fill="#fff" stroke="#4f46e5" stroke-width="2.5"/><text x="470" y="125">Rewrite query</text><rect x="385.0" y="208" width="170" height="44" rx="10" fill="#fff" stroke="#4f46e5" stroke-width="2.5"/><text x="470" y="235">Web search</text><rect x="115.0" y="308" width="170" height="44" rx="10" fill="#fff" stroke="#0e7490" stroke-width="2.5"/><text x="200" y="335">Adjudicate</text><rect x="115.0" y="408" width="170" height="44" rx="10" fill="#fff" stroke="#be185d" stroke-width="2.5"/><text x="200" y="435">Quality check</text><rect x="125.0" y="528" width="150" height="44" rx="10" fill="#fff" stroke="#047857" stroke-width="2.5"/><text x="200" y="555">Result</text><rect x="365.0" y="528" width="170" height="44" rx="10" fill="#fff" stroke="#be185d" stroke-width="2.5"/><text x="450" y="555">Human review</text><path d="M200 52V96" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><path d="M285 120H383" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><text class="l" x="334" y="110">not relevant</text><path d="M200 142V306" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><text class="l" x="240" y="225">relevant</text><path d="M470 98V30H287" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><text class="l" x="385" y="22">retry</text><path d="M470 142V206" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><text class="l" x="530" y="178">retries used</text><path d="M470 252V330H287" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><path d="M200 352V406" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><path d="M200 452V526" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><text class="l" x="236" y="494">passes</text><path d="M285 430H450V526" fill="none" stroke="#3f605e" stroke-width="2" marker-end="url(#ah)"/><text class="l" x="450" y="415">confidence &lt; 0.70 or not grounded</text></svg>
+          </details>
           <div class="project-links">
             <a href="https://claimforge-ai.streamlit.app/" target="_blank" rel="noopener">🚀 Live Demo ↗</a>
             <a href="https://github.com/nayanatumma69-collab/ClaimForge_AI" target="_blank" rel="noopener">💻 Code ↗</a>
@@ -571,6 +627,20 @@ form button{margin-top:18px;cursor:pointer;font-family:inherit}
         </div>
       </article>
 
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">My story</div>
+      <h2>From recruiter to <span class="gradient">AI builder.</span></h2>
+    </div>
+    <div class="journey">
+      <div class="card"><h3>🤝 Recruiter</h3><p>I spent years sourcing, screening and onboarding technical talent, so I know the hiring process from the inside.</p></div>
+      <div class="card"><h3>🌱 Transition</h3><p>With an M.Tech in Computer Science and Engineering, I am moving into AI through an internship and hands-on projects.</p></div>
+      <div class="card"><h3>🚀 AI builder</h3><p>I now build AI apps, including resume screening, a problem I understand from my recruitment work.</p></div>
     </div>
   </div>
 </section>
@@ -584,26 +654,40 @@ form button{margin-top:18px;cursor:pointer;font-family:inherit}
 
     <div class="experience-grid">
       <div class="card timeline-item">
-        <small>September 2026 – Present</small>
+        <small>21 September 2026 – Present</small>
         <h3>AI Intern | WeIntern</h3>
-        <p>Developing practical AI skills through hands-on assignments and projects involving Python and AI application development.</p>
+        <p>Project-based internship in AI application development, prompt engineering, machine learning workflows and Streamlit.</p>
       </div>
-
       <div class="card timeline-item">
-        <small>Previous Professional Experience</small>
-        <h3>IT Recruitment Professional</h3>
-        <p>Six years of experience in IT recruitment, candidate sourcing, screening, stakeholder coordination and talent acquisition.</p>
+        <small>November 2020 – August 2026</small>
+        <h3>Senior Recruitment Officer | TalentAhead India, Pune</h3>
+        <p>Full-cycle IT recruitment, including the Accenture client; recruited and onboarded 75 candidates from junior to manager level.</p>
+      </div>
+      <div class="card timeline-item">
+        <small>August 2019 – May 2020</small>
+        <h3>Consultant | Global Hunt India, Pune</h3>
+        <p>Coordinated technical mass-hiring drives and recruited 15 candidates.</p>
+      </div>
+      <div class="card timeline-item">
+        <small>April 2018 – July 2019</small>
+        <h3>IT Recruiter | Brij HR Solutions, Pune</h3>
+        <p>Recruited and onboarded 18 candidates for Persistent Systems and Tech Mahindra.</p>
       </div>
     </div>
 
     <div class="card" style="margin-top:20px">
-      <h3>Education & Certifications</h3>
-      <p style="margin-top:12px">
-        M.Tech – Computer Science & Engineering | B.E. – Information Technology
-      </p>
-      <p style="margin-top:10px">
-        Advanced Generative AI & Agentic AI Certification
-      </p>
+      <h3>Education &amp; Certifications</h3>
+      <p style="margin-top:12px"><strong>M.Tech, Computer Science and Engineering</strong> · JNTU · 2015</p>
+      <p><strong>B.E., Information Technology</strong> · Solapur University · 2012</p>
+      <p style="margin-top:10px"><strong>Other certifications:</strong> Computer Hardware (CCCH) · Oracle Database 10g (SQL) · Oracle Database 10g (PL/SQL)</p>
+      <div class="cert">
+        <a href="assets/genai-certificate.jpg" target="_blank" rel="noopener"><img src="assets/genai-certificate.jpg" alt="Course completion certificate: Advanced Gen AI and Agentic AI, Naresh i Technologies" loading="lazy"></a>
+        <div>
+          <h3>Advanced GenAI &amp; Agentic AI</h3>
+          <p>Naresh i Technologies · Course completion<br>May 2026 – July 2026</p>
+          <a class="btn" href="assets/genai-certificate.jpg" target="_blank" rel="noopener">View certificate ↗</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
